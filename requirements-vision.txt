@@ -1,0 +1,2 @@
+# For supported modern desktop Python only; on Jetson prefer distro OpenCV.
+opencv-python>=4.8,<5

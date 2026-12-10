@@ -1,0 +1,96 @@
+{
+  "description": "Illustrative simulation only. Never use these pulses on physical hardware without calibration.",
+  "joints": {
+    "jaw": {
+      "channel": 0,
+      "start_us": 1450,
+      "end_us": 1550,
+      "neutral": 0.0,
+      "calibrated": false
+    },
+    "head_yaw": {
+      "channel": 1,
+      "start_us": 1450,
+      "end_us": 1550,
+      "neutral": 0.5,
+      "calibrated": false
+    },
+    "head_pitch": {
+      "channel": 2,
+      "start_us": 1450,
+      "end_us": 1550,
+      "neutral": 0.5,
+      "calibrated": false
+    },
+    "eyes_x": {
+      "channel": 3,
+      "start_us": 1450,
+      "end_us": 1550,
+      "neutral": 0.5,
+      "calibrated": false
+    },
+    "eyes_y": {
+      "channel": 4,
+      "start_us": 1450,
+      "end_us": 1550,
+      "neutral": 0.5,
+      "calibrated": false
+    },
+    "right_shoulder": {
+      "channel": 5,
+      "start_us": 1450,
+      "end_us": 1550,
+      "neutral": 0.5,
+      "calibrated": false
+    },
+    "right_elbow": {
+      "channel": 6,
+      "start_us": 1450,
+      "end_us": 1550,
+      "neutral": 0.5,
+      "calibrated": false
+    },
+    "right_wrist": {
+      "channel": 7,
+      "start_us": 1450,
+      "end_us": 1550,
+      "neutral": 0.5,
+      "calibrated": false
+    },
+    "right_thumb": {
+      "channel": 8,
+      "start_us": 1450,
+      "end_us": 1550,
+      "neutral": 0.5,
+      "calibrated": false
+    },
+    "right_index": {
+      "channel": 9,
+      "start_us": 1450,
+      "end_us": 1550,
+      "neutral": 0.5,
+      "calibrated": false
+    },
+    "right_middle": {
+      "channel": 10,
+      "start_us": 1450,
+      "end_us": 1550,
+      "neutral": 0.5,
+      "calibrated": false
+    },
+    "right_ring": {
+      "channel": 11,
+      "start_us": 1450,
+      "end_us": 1550,
+      "neutral": 0.5,
+      "calibrated": false
+    },
+    "right_pinky": {
+      "channel": 12,
+      "start_us": 1450,
+      "end_us": 1550,
+      "neutral": 0.5,
+      "calibrated": false
+    }
+  }
+}

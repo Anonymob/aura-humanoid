@@ -1,0 +1,3 @@
+# Core runtime and tests use only the Python standard library.
+# Linux audio tools are OS packages: espeak (or espeak-ng), alsa-utils.
+# Optional hardware: distro python3-smbus; optional camera: OpenCV.
